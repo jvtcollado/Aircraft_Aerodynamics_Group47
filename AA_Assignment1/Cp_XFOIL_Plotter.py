@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 
 XFOIL = Path("C:\\Users\\jvtco\\OneDrive\\Bureaublad\\AEROSPACE ENGINEERING\\YEAR 2 - AE\\Q1 - Y2\\ADSEE II - Y2Q1\\Panel Methods\\XFOIL6.99\\xfoil.exe")
-AIRFOIL = "4424"
+AIRFOIL = "4424" # Shouldn't this be be 4412?
 datadir = Path(f"CpData\\NACA_{AIRFOIL}_data")
 plotdir = Path(f"CpPlots\\NACA_{AIRFOIL}_plots")
 AOA = [0, 5, 10]  # Angles of attack in deg
