@@ -1,7 +1,7 @@
   
        XFOIL         Version 6.99
   
- Calculated polar for: NACA 4424                                       
+ Calculated polar for: NACA 4412                                       
   
  1 1 Reynolds number fixed          Mach number fixed         
   
@@ -10,4 +10,4 @@
   
    alpha    CL        CD       CDp       CM     Top_Xtr  Bot_Xtr
   ------ -------- --------- --------- -------- -------- --------
-  -0.214   0.4000   0.00894   0.00289  -0.0878   0.4744   0.3065
+  -0.682   0.4000   0.00664   0.00116  -0.1037   0.6063   0.2344

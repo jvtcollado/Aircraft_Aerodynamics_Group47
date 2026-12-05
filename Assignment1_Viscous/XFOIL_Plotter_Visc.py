@@ -8,9 +8,9 @@ import os
 XFOIL = Path("C:\\Users\\lrina\\OneDrive - Delft University of Technology\\Software\\Panel Method Software\\XFOIL6.99\\xfoil.exe")
 SCRIPT_DIR = Path(__file__).resolve().parent
 
-AIRFOIL = "4424"
-datadir = SCRIPT_DIR / f"PolarData"
-plotdir = SCRIPT_DIR / f"PolarPlots"
+AIRFOIL = "4412"
+datadir = SCRIPT_DIR / f"Data"
+plotdir = SCRIPT_DIR / f"Plots"
 
 # Create directories
 datadir.mkdir(parents=True, exist_ok=True)
@@ -89,8 +89,8 @@ plt.tight_layout()
 fig.savefig(plotdir / f"polar.png", dpi=300, bbox_inches='tight')
 
 # Plot the transition point vs alpha
-alpha = data[:, 0]
-xTr = data[:, 5]
+alpha = data[12:32, 0]
+xTr = data[12:32, 5]
 
 fig, ax = plt.subplots(figsize=(7, 4.5))
 ax.plot(alpha, xTr)

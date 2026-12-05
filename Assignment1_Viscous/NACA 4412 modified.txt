@@ -1,0 +1,6 @@
+NACA 4412
+x/c_tr @ Cl = 0.4: 0.6063
+Cl/Cd = 60.24
+
+modified with max thickness further aft: 0.6920
+Cl/Cd = 63.37
