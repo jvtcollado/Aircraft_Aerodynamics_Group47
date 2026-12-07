@@ -5,7 +5,7 @@ from pathlib import Path
 import os
 
 # Paths
-XFOIL = Path("C:\\Users\\lrina\\OneDrive - Delft University of Technology\\Software\\Panel Method Software\\XFOIL6.99\\xfoil.exe")
+XFOIL = Path("C:\\Program Files\\Panel Method Software\\XFOIL6.99\\xfoil.exe")
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 AIRFOIL = "4412"
@@ -16,7 +16,7 @@ plotdir = SCRIPT_DIR / f"Plots"
 datadir.mkdir(parents=True, exist_ok=True)
 plotdir.mkdir(parents=True, exist_ok=True)
 
-compute = False
+compute = True
 
 # Compute the polars
 
